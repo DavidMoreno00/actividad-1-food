@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodTracker Login</title>
+  <link rel="stylesheet" href="views/index.css">
+</head>
+
+<body>
+  <nav class="nave">
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="#">Menú</a></li>
+      <li><a href="#">Reservas</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <div class="contenedor">
+    <div class="izquierda">
+      <div class="logo">
+        <img src="views/Recurso 2.png" alt="FoodTracker">
+        <h1>FoodTracker</h1>
+      </div>
+
+ 
+      <form onsubmit="irAlIndex2(event)">
+        <input type="text" placeholder="USUARIO" required>
+        <input type="password" placeholder="PASSWORD" required>
+
+        
+        <button type="submit" href="index2.html">INGRESAR</button>
+      </form>
+    </div>
+
+    <div class="derecha">
+      <img src="views/Recurso 1.png" alt="">
+    </div>
+  </div>
+
+  <script>
+    function irAlIndex2(event) {
+      event.preventDefault(); // evita recargar la página
+      window.location.href = "index2.html"; // redirige al index2
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nav con Submenú</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="views/index2.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <ul class="menu">
+            <li><a onclick="window.location.href='index.html'">Inicio</a></li>
+            <li class="submenu">
+                <a onclick="window.location.href='index3.html'">Registro</a>
+                <ul class="Comida">
+                    <li><a href="#">Comida</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Historia</a></li>
+            <li><a href="#">Contacto</a></li>
+            <li><a href="index3.html">Reservas</a></li>
+            <li><a href="#">Ejercicio</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="saludo">
+        <h1>Bienvenido al FoodTracker</h1>
+
+    </div>
+    <div class="saludo">
+        <h2>Esta lista para iniciar una vida mejor</h2>
+    </div>
+    <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="views/Recurso 2.png" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="views/Recurso 1.png" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="views/Recurso 2.png" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+        <div class="d-grid gap-2 col-6 mx-auto">
+            <button class="btn btn-primary" type="button" onclick="window.location.href='index3.html'">INICIO</button>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>

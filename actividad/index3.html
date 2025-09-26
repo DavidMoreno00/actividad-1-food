@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nav con Submenú</title>
+    <link rel="stylesheet" href="views/index3.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <ul class="menu">
+            <div class="logo">
+                <img src="views/Recurso 2.png" alt="FoodTracker">
+            </div>
+            <li><a href="#" onclick="window.location.href='index.html'">Inicio</a></li>
+            <li class="submenu">
+                <a href="#" onclick="window.location.href='index3.html'">Registro</a>
+                <ul class="Comida">
+                    <li><a href="#">Comida</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Historia</a></li>
+            <li><a href="#">Contacto</a></li>
+            <li><a href="#">Reservas</a></li>
+            <li><a href="#">Ejercicio</a></li>
+        </ul>
+    </nav>
+    <div class="titu">
+        <h2>Registro de Alimento</h2>
+    </div>
+
+
+    <form id="encuestaForm">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre"><br><br>
+
+        <label for="hora">Hora:</label><br>
+        <input type="time" id="hora" name="hora"><br><br>
+
+        <label for="calorias">Calorías:</label><br>
+        <input type="number" id="calorias" name="calorias"><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+/* Reset y estilos base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* --- NAVBAR --- */
+.nave {
+  display: flex;
+  justify-content: flex-end; 
+  align-items: center;
+  background: linear-gradient(90deg, #17C694, #13a87f);
+  padding: 12px 40px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-links li a:hover {
+  color: #dff;
+  transform: translateY(-2px);
+}
+
+/* --- CONTENEDOR LOGIN --- */
+.contenedor {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+.izquierda {
+  width: 50%;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.logo img {
+  width: 220px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.logo h1 {
+  margin-top: 12px;
+  font-style: italic;
+  font-size: 26px;
+  color: #17C694;
+}
+
+/* --- FORMULARIO --- */
+form {
+  width: 80%;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+input[type="text"],
+input[type="password"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border: 1px solid #17C694;
+  box-shadow: 0 0 6px rgba(23,198,148,0.3);
+}
+
+button {
+  padding: 14px;
+  background-color: #17C694;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #13a87f;
+  transform: translateY(-1px);
+}
+
+/* --- DERECHA (IMAGEN) --- */
+.derecha {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #17C694 0%, #13a87f 100%);
+  padding: 40px;
+}
+
+.derecha img {
+  max-width: 450px;
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.2);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+  .contenedor {
+    flex-direction: column;
+  }
+
+  .izquierda, .derecha {
+    width: 100%;
+    height: auto;
+  }
+
+  .derecha {
+    padding: 20px;
+  }
+
+  .logo img {
+    width: 180px;
+  }
+}

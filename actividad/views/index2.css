@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  background: linear-gradient(90deg, #17C694, #13a87f);
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.menu > li {
+  position: relative;
+}
+
+.menu > li > a {
+  display: block;
+  padding: 14px 24px;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.3s ease, padding 0.2s ease;
+}
+
+.menu > li > a:hover {
+  background-color: rgba(0,0,0,0.1);
+  padding: 14px 28px; /* pequeño efecto al pasar el mouse */
+}
+
+/* --- SUBMENÚ --- */
+.submenu .Comida {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  list-style: none;
+  padding: 8px 0;
+  margin: 0;
+  min-width: 180px;
+  z-index: 10;
+}
+
+.submenu:hover .Comida {
+  display: block;
+}
+
+.Comida li a {
+  display: block;
+  padding: 12px 16px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.Comida li a:hover {
+  background-color: #f1f1f1;
+  color: #17C694;
+}
+
+/* --- CONTENIDO --- */
+.cuerpo {
+  font-family: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  text-align: center;
+  padding: 20px;
+}
+
+.saludo {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #17C694;
+  margin-bottom: 20px;
+}
+
+.img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
